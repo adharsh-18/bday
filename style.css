@@ -162,3 +162,30 @@ button.next-button:active,
   margin-bottom: 25px;
   box-shadow: 4px 5px 0 rgba(48,40,62,.15);
 }
+
+@media (min-width: 700px) {
+  body {
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    background: #FFF8F0 !important;
+  }
+
+  #app {
+    display: none;
+  }
+
+  body::before {
+    content: "Please open this website on a phone 📱";
+    max-width: 320px;
+    padding: 24px;
+    border: 1px solid rgba(48, 40, 62, 0.12);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.75);
+    color: #615b68;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(48, 40, 62, 0.08);
+  }
+}

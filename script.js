@@ -1,4 +1,10 @@
 const PAGES = [
+    {
+    type: "memory",
+    bg: "#EADFFF",
+    message: "Hi CUTIE baby",
+    images: []
+  },
   {
     type: "question",
     bg: "#EADFFF",
