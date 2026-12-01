@@ -83,7 +83,7 @@ const PAGES = [
   {
     type: "memory",
     bg: "#FFDCCC",
-    message: "We literally had soooo much fun, baby! 😂🛁 Remember the BATHTUB?",
+    message: "We literally had soooo much fun, baby! 😂 Remember the BLUETOOTH?",
     images: ["images/file5.png"]
   },
   {
