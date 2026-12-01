@@ -129,7 +129,7 @@ button.next-button:active,
 }
 
 .gallery img {
-  width: 50%;
+  width: 100%;
   border-radius: 4px;
   transform: rotate(-2deg);
 }
